@@ -1,4 +1,7 @@
-"""Example: an aSSM-reduced model of the soft arm SoPrA, learned from simulated recordings.
+"""
+Copyright (c) 2026, ETH Zurich.
+
+Example: an aSSM-reduced model of the soft arm SoPrA, learned from simulated recordings.
 
 The arm has seven inputs: the rotation of its base and six chamber pressures. Six observables describe its tip:
 an orientation vector (observables 0-2) and the position (3-5). The script fits the critical manifold, the aSSM,

@@ -1,4 +1,7 @@
-"""Critical manifold of an aSSM model: the steady states y and the static inputs u as functions of each other."""
+"""
+Copyright (c) 2026, ETH Zurich.
+
+Critical manifold of an aSSM model: the steady states y and the static inputs u as functions of each other."""
 import warnings
 
 import numpy as np

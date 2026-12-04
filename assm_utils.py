@@ -1,3 +1,7 @@
+"""
+Copyright (c) 2026, ETH Zurich.
+"""
+
 import numpy as np
 import scipy.spatial.distance as distance
 from scipy.integrate import solve_ivp

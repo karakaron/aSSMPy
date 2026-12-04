@@ -1,3 +1,8 @@
+"""
+Copyright (c) 2026, ETH Zurich.
+"""
+
+
 import numpy as np
 from scipy.io import loadmat, savemat
 import scipy.linalg as linalg
