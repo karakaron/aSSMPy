@@ -1,0 +1,15 @@
+# The conda environment of the project: `conda env create -f environment.yml`, then `conda activate assmpy`.
+# conda installs the packages the code needs (they are declared in pyproject.toml); the pip step then installs
+# the repository itself in editable mode, so that changes to the code take effect without reinstalling.
+name: assmpy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - pip
+  - pip:
+      - -e .

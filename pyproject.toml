@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assmpy"
+version = "0.1"
+description = "Data-driven model reduction with adiabatic spectral submanifolds (aSSMs)"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "scikit-learn", "matplotlib"]  # matplotlib is needed only for plotting
+
+# The library is the set of modules at the repository root; `pip install -e .` makes them importable from anywhere,
+# in particular from the scripts in example/.
+[tool.setuptools]
+py-modules = ["assm", "critical_manifold", "assm_utils"]
